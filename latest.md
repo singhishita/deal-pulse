@@ -1,4 +1,4 @@
-# Deal Pulse — 10 December 2026
+# Deal Pulse — 11 December 2026
 
 _Covering the last 30 hours. Generated automatically._
 
@@ -6,26 +6,28 @@ _Covering the last 30 hours. Generated automatically._
 
 _Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
 
-- [Couche-Tard completes $8.6B acquisition of Zabka Group - CSP Daily News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3UtcV9HVmdMcUp4TEF5X3JiN1JHZHZaUm1Jb1c2QlRzLVRLdzVPdnJ0NWEwaHNqTnlGMzJIMURuTTJZbDFsdktMZnNXQldiSW1GcEducDZ2bGlLb2lBNnlVMXAxNmYxMGFGbkhwd3NJV0N2UG12R2RqaU9qYTJjTmpfeFN4Tll3WGJqc1MyclZyakhkclNuT2RYdHdvZTVq?oc=5)
+- [Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXRSS0toNUo3Wm1pRnQ2M1dpakd4M1dCX0dqSC0zTFdHOTg5VlZ3R0ZWMHpwSDFjRVBqS1dJeW8tTHl5UFNBMElza1lCRmFRdGRHZnktT3VNRDNzLUlrY2tOZVU2RUxRYzdVOHU0XzROWUNuWkdocGZmYWoyX245S3VrNDVJWm9mWTV6T2dwLXdSVk1DQzRYUVI4d2hVTlRMenk0aHVsNE1keVJuT2lCaVV3Mm9SWTRVTGppRVV4bjJuVzRidnhjeVpTTVlMMzR5SjlXRlIzRGFyNGxlTWVhUQ?oc=5)
+- [Couche-Tard completes $8.6B acquisition of Żabka Group - CSP Daily News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ0dBN2FEOTBfM2RIWmd2eXJRMGJQYlhUM3hzbXpTdHdfRWdyQjl4M0QtaEpsc2RGSVgtbEtTVzFGTHZyN0VZdHhVWGdGd3pqNjlkQ0RwNzBKeEJxTmN4aThNUmJkRnpRM3kxSml2TkZFOUpfNW80ck55a2dobmVRMk1GN2dLVGdCRTVmTGNxNDJrbVVPYmJzcTdKaw?oc=5)
+- [GenieRx Completes Acquisition of Omnicare - BioSpace](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2FaU1JiRVNIaUFmM2JDTnJ5Vzd2eEx3dVduaUc4TFpseDJtY053SnZ0dnMzRmFFbVJvTHlTRzBDaVNfeklscjFYQTUtYXZaZ0x6am9uTmVXRTFJWFRQT0daUDZfdmxxdm8zcnlrNUFPYWkzVUFDMjZuUExrTGNMQnhpcEJ2UkRp?oc=5)
+- [Why Is Artiva Biotherapeutics Stock Gaining Friday? - Artiva Biotherapeutics (NASDAQ:ARTV) - Benzinga](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb201NWczWG8tX3ZHN01PM1JIZ1lEMUlSSW5TUk9vRk5hb0FFT3JHc2NvOUJBdzd3azhORWtCU3ZleTJfZ3FSSWFPdFJRSzgwdzhtM3o0OFpselRhMWY1b3oySmUySTg5MF92cmRDZm9VTFlOWkYzMEp3WGpBNWpQM3BIYUlqZS12dmE0NjhRVVFMVEhsQ1lycUQxWTBfUkplLVlQYnBWWktnV0JTYk5tSWRtWVNuZlE?oc=5)
+- [Deal to sell 47 Gen Korean BBQ restaurants for $100M is finalized - Nation’s Restaurant News](https://news.google.com/rss/articles/CBMinwFBVV95cUxOV0s1c2pmV1hGRS1tSTdwYmNGdHc1YmZpeXFQaFRvNWVhbHo5NGwxZmlrWkZoWUlrV1h4ZXFhSVk2eVBVVVhrN00yMzVvRlBHc0F0OVVZYjd0cVppbXJkNm01TkZCQTlhMExSUlJaTkg4ZTE5Q3lSRG5LUm12dFJMbGdTLVhwVVpIcThtd2wtUmlBWWpXZUFxSWZRZ3Z1a3c?oc=5)
+- [Alimentation Couche-Tard Completes Landmark Acquisition of Żabka Group - Convenience Store News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHdiNTVtdXNmQ3V5VzZRUTNtMk0yWEhieFBUbWozSzBoX3gyeE44VFVhV3JLNVNfMngxRDkwbU1wQmZhZXpwdzY4SnRJTHNFQUpkVHRsMFNpYUZfTG12REpCU2xQWDJFRmI1S25ORGxyamNpTlZndW1mbUdDMm56VWtJSjVXQnZRckNTb1RiOA?oc=5)
 
 ## Deal Tech and Diligence
 
-_Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
-
-- [Zinnov Breaks into Top 3 M&A Advisors for India's IT & ITES Sector in Venture Intelligence League Tables - PR Newswire](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcnlUdF83bTQtbEVJWHkxMnZOeXgyb1kwZ2FNbXV6YWZaT3RTbXFOUllSN3pmLU1zUWJhME9kZ0lCN0M4ZUZ0emVEc21rOXg2TFhIeloxNi1DdUwxLWVjWkRWS216d3h0cFZhQTFmT1lTOHRMX1JKc2ljbF9Yam11MllkbVZKejdlZWctMnlyX3FxT0JHN0xIOEdUQVAzQXo1TzEzZUdXWmFiU1l0UC00NnZYaXdpbU85UmM1Nmpmdmc2aWxic3pCMlpOTXZrendLdUF4YjF5SHRrREhuU1BNVU1vMHJGLXlIRGQwUVN6dTJRUQ?oc=5)
+_No coverage in this window._
 
 ## Consulting Research
 
-_Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
-
-- [The agentic AI paradox: Control isn't a brake, it's an accelerator - EY](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjNwYUVlZHA3TDMzdUE2S1p6cUowa25NRXZhbVlfYy1Kd0FxZmxrUXJpSW9tNG5SNlNQemFLTXFrWHlxUmx1dmdGZTNXemZtcWhpSTZUeFJVTE42WG1GZ0hHemY5U2JuUDlXSjEwM3g0ekJhQWQ1SzlPR3lGY0NuaDY2SzR4ZGVXOGhhcWNIMWg2OHctTERKbkwwVG9WTUky?oc=5)
+_No coverage in this window._
 
 ## AI Industry
 
 _Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
 
-- [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap - CNBC](https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5)
-- [Corvic AI and IndyKite Partner to Address Enterprise AI Agent Intelligence and Governance - TechBullion](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk5MY0ExbTJDc0NudG5iRlhDMVRpMVBJa0wtZXA3aVBDaWU2VFcwSFBzeFdiRHFqZFk3eWd1cGVKTUNHY0wwTGFNSDZJTXNTM0dmWklsUDVWY3F0U080S05zRDFlbW9EMXVpeGF2Y1RvNHY2cmlRM0dBNHVrSE96TnB4SV9TNDFWVzFUQUgzUXV6cm8yWnZwMVFPU1ZraHVWbGhxRko0Qnhyb3hjcUpNb0ZPLWI?oc=5)
+- [OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5)
+- [AI in 2026: How open-weight challenged dominance of proprietary models - Business Standard](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVDN1NXZEd0E5dnVVT0JOSzZPX25HUFNfNGR3VUpIUWdGRkg0cG5BNUZYZk1FNDVqTkxCUUMweVVKTlczeWxKdmJOUWNhcVBHMl9sUVZ1SFpLTWs4bENzdGhyQmpuMzZ4VDZWSWlDOHlXcmYtcGI5dmQzSGpiUDJSVERfN213YS1LaUVXeENsOHBQQjdfSnFZS01jZmd2NXd6NWtOeHdJTVY4R1FMaGlqWFhVcUVrd1VyNDhnN0ZUQTVtZFdyZ2dPUG9lSDV4YXc1cUdSajB0UVNFVTFCNWpSYlZfNlNoN21vT0xWRTljSdIB9AFBVV95cUxPekV0MjB2RXFlaU45Nk9jSFA5bEgzSGVpbG91dlRubTF1WVRQYkNZTFo0UnNLcElubkhXVzdUZXZYaFpmekpIWHlwa3JPUHljRGpvTUs1NTNwN2I5YTgtT0dYMmN4MGlJSlFWN3Q2ekE4YjZHQ1l1TFNGeEI2Wml5Slk1OUVpQ1RNdjBFZ1NZZGhGQjVuOXgxb0xHLU9GYmhaQkdpaXFsTmJXd3I1ODh0UlU0NXcxeExPZy1BclBDQndGMnFmWE9HcFlsZWVYVGhFcVd2a2ZYNVVWNl9Pb280NHFUR2lraWoxRWF3T25UVXF4MTNH?oc=5)
+- [Muse launch in sight, Meta blocks AI assistant Instinct from WhatsApp - Business Standard](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNG96Sm1oNHhBMTNnc2oyZ0JoMVF5TlVKbi1makhTSmtRdVVocW0xS0hvWGFieU5pMjE1eFNmdlJZS0FxZ3FNbGo2TkozTlVQbUZYdFdUcllxeU1Jb2tFdjhJVS1Ya2N4dVBaSnVLSncxQXJ5UTVLWTRObFNLWjRlRWNCN1lSLWRIQmkydG9XVnYyVXpZV0ZBcVpGQ0Q2N0RWanQ5NmtkRHlpTFh5a2R2LUZMdUVJQzhtWi1rY3M3TGFSNnFBY19uZUt2RnpDblNRUVlHQTgxbFdoTTFHZm53M1RXUWhVdXEyX1d6YlEtdUvSAfYBQVVfeXFMT1FlVGlzWXhZa2lCN3M5dld6TXplazR1dDRYa0VzY3lyeXhNZEg1OVpiNm5rdmFUN3dGT05VVG9QSTFYMFlqS3JQcWZUQUF6TnpTY2dUVDc2RW5WN2R6cWVlSWRsRXkweWJuS19kR3B1ZzdJUnVuRDM5V0RVNjNDR19wMDVVcnpzeVJ6ZVFYd1VzSVBOcG5kWXBhWUhWeWk3Q3NJVUlDb1hFRU9HZ1hRZFUweGZ0RExZeE9nZFdfbm9ZdW1ZNWVfc3lrdVVLblVYTHFSRDNUZ1FERTkwd2RpZHNwTktMc3VwRGFHNXpLRklicDZqOGd3?oc=5)
 
 ## AI Policy and Regulation
 
