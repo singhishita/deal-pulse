@@ -1,4 +1,4 @@
-# Deal Pulse — 17 December 2026
+# Deal Pulse — 18 December 2026
 
 _Covering the last 30 hours. Generated automatically._
 
@@ -6,11 +6,15 @@ _Covering the last 30 hours. Generated automatically._
 
 _Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
 
-- [Guidewire completes $1.7bn hyperexponential acquisition - Insurance Business](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUhtWDdZU2VvSy1vU2l2SUUxSF90UWE4YjJkVkVaMnZZdzR6czA4bldDZ3VYY0xHcTYxelljT2kxbkxWd2gtZjUxQldNUEZXY3N3cnlZNGNxMXdnVzFPcEpWWlRGcHpvS2M2VzNDMENoeGNzbjBQaVJ5N1Y1RFJ6SGlvRWJzT2psZV9hNXYtUWt1eFhxNGlYOE9zbmtZTjJrd3p3Qk1OeTdMa0M1a1RTeWtjekZVWmwtazVOdDZUSmY3eFp0dGNKaUZQa0k?oc=5)
+- [Couche-Tard closes on acquisition of Irving Oil’s retail fuel and cardlock assets in Canada - CSP Daily News](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGtBYWx6WDN2T3pBTHBxeUZSemRaWjREVE9YcWhLcnBBeVZKX0xRQzBYaHhHUUFyZUZ6bTE0ZjZOaFM5RjlKVl9ic1RBUHk4c2Y2V0dNQWJFTTg0S2dUNHhCeUFySUdVSWk1Wnd6ZUxpY3VKY3pnVWdNbkNqYmo1OGg2d3FidWNpTlN5RDJWQU5jYUZZVUNoUVVvdHBxZzV1WjA3SGpjVVhkenp5RE1LZnFPRngzeXNzd3ZHTQ?oc=5)
+- [Banner Capital Completes Seaway Group Acquisition - PR Newswire](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlM5c2NRcmVSOG9Ya2FycEUxbjVkd3BwWU9xY3l1QTJTSlpRVnNXbEc2am03UXNhc2pFS2xnV0QtNWRHTjhERkV1ZDd0VVdJdjZjRUc4UExEX0NGU1pwVUlhRTJURzlFMXBJMlU4MUs4ejFsS0lpOWxnbzJ1eHdWcm1selZZQkF4NjZvQ2hYRlBTQ1VOYWsxQ3FVdU5VTFN0SVFTdElNWV8?oc=5)
+- [Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise - Business Wire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdkFBNDUzbmlsQ2xjaEhQUmhlT2VHT3FXaGJ1ZEo1ZWZLZGxmX3lQYVdJeUExOS1Ud3lSQllFWkVlTzNFazZuNFllYWo5amlOZnlMOURfMGlqVlJJZzNzOWV1S0hVdG5WY0d0RWJCSGI2ck1hZlhneER2QjRzU3MtOHVIZ19vRHl3VGVsVFBmZy11SnQyOWlMTk1UaURFYVBsbk9GMTZsbEVHSnBpc2hTWlFWbkc0dU1LQWx4SzVLZElQaXRsN0N3cFI0d1lNaHVqN3ZManVVUnNfV0xMNTNLTm9iYw?oc=5)
 
 ## Deal Tech and Diligence
 
-_No coverage in this window._
+_Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
+
+- [RKON - Private Equity IT Services - yespress.io](https://news.google.com/rss/articles/CBMiPEFVX3lxTFA5cVBkekFwRUl2S0JMWlE2T0xsSHN4MEhmejFxeTRNb1hwdGtZQy1paVJSTjZFT19kcDgyMg?oc=5)
 
 ## Consulting Research
 
@@ -18,12 +22,7 @@ _No coverage in this window._
 
 ## AI Industry
 
-_Summary failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}_
-
-- [Roundup: The race to win enterprise AI model buyers - TechTarget](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2dfakZiN0JyUjBUcEVrTHhsMjNOUVN1dEdYNmlBV3VjQThiQ3VZV1Nva0ZzYTRCTEFEdzZWODdMR1h4bUZjMG14Y1k4ZHpfNFRKM3FkNTBRaUJWTVJvTDhrVWFlVEphSFRHVnJLaVZOLVNKTVV2dTAySUhMdGhyaVR5b0Ewdkh4eFJhTlBzX3JsNFdj?oc=5)
-- [States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5)
-- [Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5)
-- [States Sue AI Giants Over High-Risk Model Safety Measures - Manufacturing Business Technology](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUVWdzhrVEd0UUlRdnFkV0xHbXhSMzdxbzluM1lLTXczeDRJcUFRVTFyQTN1TGp0bHlaSVlwdXg3RTVJZmFhUXNfbzB1dVNLaW5jc1ZWS2N3NjQ4Y3pWaHBTS1JZaS15S3BublNUVkh4dzc1M2JlSi1uNUxfcGtJMlhsZi0xc29rZ2xvazByRFhtQ3FHVGtCNk1sXzdZU2lJR0Y2OFpXVkJ5aGE5Qm1ueWNrLUw0V0ZW?oc=5)
+_No coverage in this window._
 
 ## AI Policy and Regulation
 
