@@ -1,4 +1,4 @@
-# Deal Pulse — 30 December 2026
+# Deal Pulse — 31 December 2026
 
 _Covering the last 30 hours. Generated automatically._
 
